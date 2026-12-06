@@ -1,5 +1,20 @@
 # AI Skills Library
 
+<!-- retrovee-portfolio -->
+## Retrovee marketing and SEO toolkit
+
+I curated these repositories as a reference for marketing and SEO work on Retrovee, my e-commerce team project. Each row shows the workflow I keep the fork for and credits the upstream project.
+
+| Retrovee fork | Use case | Upstream project |
+| --- | --- | --- |
+| [retrovee-marketingskills](https://github.com/devansh677/retrovee-marketingskills) | Campaign planning, copywriting, and storefront conversion | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) |
+| [retrovee-ai-marketing-skills](https://github.com/devansh677/retrovee-ai-marketing-skills) | Marketing research and content production | [ericosiu/ai-marketing-skills](https://github.com/ericosiu/ai-marketing-skills) |
+| [retrovee-claude-seo](https://github.com/devansh677/retrovee-claude-seo) | Technical storefront SEO audits | [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo) |
+| [retrovee-geo-seo-claude](https://github.com/devansh677/retrovee-geo-seo-claude) | Visibility checks for AI search | [zubair-trabzada/geo-seo-claude](https://github.com/zubair-trabzada/geo-seo-claude) |
+| [retrovee-notfair-plugin-seo](https://github.com/devansh677/retrovee-notfair-plugin-seo) | SEO checks using the NotFair plugin | [tmenov/notfair-plugin-seo](https://github.com/tmenov/notfair-plugin-seo) |
+| [retrovee-seomachine](https://github.com/devansh677/retrovee-seomachine) | SEO research, planning, and drafting | [TheCraigHewitt/seomachine](https://github.com/TheCraigHewitt/seomachine) |
+
+
 Start here if Devansh asks you to consult this library. This repository is a reference index, not an installer.
 
 ## How an AI should use this repository
